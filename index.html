@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineZone — รีวิวหนัง & เกม</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Sans+Thai:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== STICKY NAV ===== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">CineZone</div>
+    <div class="nav-links">
+      <a href="#hero">หน้าแรก</a>
+      <a href="#about">เกี่ยวกับ</a>
+      <a href="#gallery">แกลเลอรี</a>
+      <a href="#cards">รีวิว</a>
+      <a href="#footer">ติดต่อ</a>
+      <span class="toggle-label">🌙</span>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"></button>
+      <span class="toggle-label">☀️</span>
+    </div>
+    <div class="hamburger" id="hamburger" aria-label="เมนู">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#hero">หน้าแรก</a>
+    <a href="#about">เกี่ยวกับ</a>
+    <a href="#gallery">แกลเลอรี</a>
+    <a href="#cards">รีวิว</a>
+    <a href="#footer">ติดต่อ</a>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <span class="hero-tag">🎬 รีวิวหนัง & เกม ภาษาไทย</span>
+      <h1 class="hero-title">
+        CINE<br>
+        <span>ZONE</span>
+      </h1>
+      <p class="hero-desc">
+        ศูนย์รวมรีวิวหนังและเกมที่ตรงไปตรงมา ไม่มีสปอย เข้าใจง่าย
+        อัปเดตทุกสัปดาห์ โดยนักวิจารณ์ที่รักความบันเทิงจริงๆ
+      </p>
+      <a href="#cards" class="hero-cta">▶ อ่านรีวิวล่าสุด</a>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-sm">
+        <img src="https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_FMjpg_UY4096_.jpg" alt="Dune Part Two" />
+        <div class="overlay"><span>⭐ 8.8 หนัง</span></div>
+      </div>
+      <div class="hero-card-sm">
+        <img src="https://image.api.playstation.com/vulcan/ap/rnd/202108/0410/UAnLUUMdxA9cow8TEe8IfhuC.png" alt="Elden Ring" />
+        <div class="overlay"><span>⭐ 9.5 เกม</span></div>
+      </div>
+      <div class="hero-card-sm">
+        <img src="https://upload.wikimedia.org/wikipedia/en/4/46/Grand_Theft_Auto_VI.png" alt="GTA VI" />
+        <div class="overlay"><span>⭐ 9.8 เกม</span></div>
+      </div>
+      <div class="hero-card-sm">
+        <img src="https://m.media-amazon.com/images/M/MV5BNTQ3MjFkNjgtODc4Ny00MWMxLTg4YmEtZTRjZjVhYzAyMDVkXkEyXkFqcGc@._V1_FMjpg_UX947_.jpg" alt="Oppenheimer" />
+        <div class="overlay"><span>⭐ 8.9 หนัง</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about-section">
+  <div class="container">
+    <div class="section-heading">
+      <div class="section-tag">เกี่ยวกับเรา</div>
+      <h2 class="section-title">ทำไมต้อง CineZone?</h2>
+      <p class="section-desc">
+        เราคือกลุ่มคนที่หลงรักโลกของภาพยนตร์และเกม รีวิวทุกชิ้นเขียนด้วยใจ
+        ไม่มีสปอนเซอร์มาบงการ ได้คะแนนจริง บอกตรงๆ ว่าคุ้มหรือไม่คุ้ม
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section id="gallery" class="gallery-section">
+  <div class="container">
+    <div class="section-heading">
+      <div class="section-tag">แกลเลอรี</div>
+      <h2 class="section-title">โปสเตอร์เด่น</h2>
+      <p class="section-desc">รวมภาพจากหนังและเกมที่เราได้รีวิว คลิกเพื่อดูรายละเอียด</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item" onclick="openModal('dune')">
+        <img src="https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_FMjpg_UY4096_.jpg" alt="Dune Part Two" />
+        <div class="gallery-overlay">
+          <div class="badge">หนัง</div>
+          <h3>Dune: Part Two</h3>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="gallery-item" onclick="openModal('eldenring')">
+        <img src="https://image.api.playstation.com/vulcan/ap/rnd/202108/0410/UAnLUUMdxA9cow8TEe8IfhuC.png" alt="Elden Ring" />
+        <div class="gallery-overlay">
+          <div class="badge">เกม</div>
+          <h3>Elden Ring</h3>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="gallery-item" onclick="openModal('oppenheimer')">
+        <img src="https://m.media-amazon.com/images/M/MV5BNTQ3MjFkNjgtODc4Ny00MWMxLTg4YmEtZTRjZjVhYzAyMDVkXkEyXkFqcGc@._V1_FMjpg_UX947_.jpg" alt="Oppenheimer" />
+        <div class="gallery-overlay">
+          <div class="badge">หนัง</div>
+          <h3>Oppenheimer</h3>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="gallery-item" onclick="openModal('botw')">
+        <img src="https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg" alt="Zelda BotW" />
+        <div class="gallery-overlay">
+          <div class="badge">เกม</div>
+          <h3>Zelda: Breath of the Wild</h3>
+          <div class="stars">★★★★★</div>
+        </div>
+      </div>
+      <div class="gallery-item" onclick="openModal('avatar')">
+        <img src="https://m.media-amazon.com/images/S/pv-target-images/f0535dd61f56bddd6ee7f3bfb765645e45d78f373418ae37ee5103cf6eebbff0.jpg" alt="Avatar 2" />
+        <div class="gallery-overlay">
+          <div class="badge">หนัง</div>
+          <h3>Avatar: Way of Water</h3>
+          <div class="stars">★★★★☆</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CARDS ===== -->
+<section id="cards" class="cards-section">
+  <div class="container">
+    <div class="section-heading">
+      <div class="section-tag">รีวิวล่าสุด</div>
+      <h2 class="section-title">บทวิจารณ์คัดสรร</h2>
+      <p class="section-desc">คะแนนและความเห็นตรงๆ จากทีมงาน CineZone</p>
+    </div>
+    <div class="cards-grid">
+
+      <div class="card" onclick="openModal('dune')" style="animation-delay:0.1s">
+        <div class="card-img">
+          <img src="https://m.media-amazon.com/images/M/MV5BNTc0YmQxMjEtODI5MC00NjFiLTlkMWUtOGQ5NjFmYWUyZGJhXkEyXkFqcGc@._V1_FMjpg_UY4096_.jpg" alt="Dune Part Two" />
+          <span class="card-type">หนัง</span>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Dune: Part Two</div>
+          <div class="card-desc">มหากาพย์ไซไฟที่ยิ่งใหญ่ที่สุดแห่งทศวรรษ Denis Villeneuve พาเราดื่มด่ำโลก Arrakis ได้อย่างน่าทึ่ง</div>
+          <div class="card-footer">
+            <div class="card-score">8.8</div>
+            <div class="card-btn">อ่านต่อ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" onclick="openModal('eldenring')" style="animation-delay:0.2s">
+        <div class="card-img">
+          <img src="https://image.api.playstation.com/vulcan/ap/rnd/202108/0410/UAnLUUMdxA9cow8TEe8IfhuC.png" alt="Elden Ring" />
+          <span class="card-type">เกม</span>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Elden Ring</div>
+          <div class="card-desc">โลกเปิดที่ยากและสวยงามจาก FromSoftware x George R.R. Martin เกม RPG แห่งปีที่ทุกคนต้องลอง</div>
+          <div class="card-footer">
+            <div class="card-score">9.5</div>
+            <div class="card-btn">อ่านต่อ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" onclick="openModal('oppenheimer')" style="animation-delay:0.3s">
+        <div class="card-img">
+          <img src="https://m.media-amazon.com/images/M/MV5BNTQ3MjFkNjgtODc4Ny00MWMxLTg4YmEtZTRjZjVhYzAyMDVkXkEyXkFqcGc@._V1_FMjpg_UX947_.jpg" alt="Oppenheimer" />
+          <span class="card-type">หนัง</span>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Oppenheimer</div>
+          <div class="card-desc">Nolan ทำหนัง 3 ชั่วโมงให้ดูไม่กะพริบตา Cillian Murphy สุดยอดมาก หนังแห่งปี 2023</div>
+          <div class="card-footer">
+            <div class="card-score">8.9</div>
+            <div class="card-btn">อ่านต่อ</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" onclick="openModal('botw')" style="animation-delay:0.4s">
+        <div class="card-img">
+          <img src="https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg" alt="Zelda BotW" />
+          <span class="card-type">เกม</span>
+        </div>
+        <div class="card-body">
+          <div class="card-title">Zelda: Breath of the Wild</div>
+          <div class="card-desc">เกมที่นิยามความหมายของ Open World ใหม่ทั้งหมด เสรีภาพในการเล่นสูงมาก ยังสนุกถึงทุกวันนี้</div>
+          <div class="card-footer">
+            <div class="card-score">9.7</div>
+            <div class="card-btn">อ่านต่อ</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo-text">CineZone</div>
+        <p>ศูนย์รวมรีวิวหนังและเกม ภาษาไทย อัปเดตทุกสัปดาห์ โดยทีมงานที่รักความบันเทิงจริงๆ</p>
+        <div class="social-links">
+          <a href="#" class="social-btn" title="Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="#" class="social-btn" title="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="social-btn" title="YouTube">
+            <i class="fa-brands fa-youtube"></i>
+          </a>
+          <a href="#" class="social-btn" title="X / Twitter">
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>รีวิว</h4>
+        <ul>
+          <li><a href="#">หนังในโรง</a></li>
+          <li><a href="#">ซีรีส์ Streaming</a></li>
+          <li><a href="#">เกม PC</a></li>
+          <li><a href="#">เกม Console</a></li>
+          <li><a href="#">เกม Mobile</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>เนื้อหา</h4>
+        <ul>
+          <li><a href="#">บทความพิเศษ</a></li>
+          <li><a href="#">Top 10 ประจำเดือน</a></li>
+          <li><a href="#">ตัวอย่างหนัง</a></li>
+          <li><a href="#">Preview เกม</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>เกี่ยวกับ</h4>
+        <ul>
+          <li><a href="#">ทีมงาน</a></li>
+          <li><a href="#">นโยบายรีวิว</a></li>
+          <li><a href="#">ติดต่อโฆษณา</a></li>
+          <li><a href="#">ส่งรีวิวของคุณ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 CineZone — All rights reserved.</span>
+      <span>Made with ❤️ for film &amp; game lovers</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== MODAL ===== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal">
+    <div class="modal-poster">
+      <img id="modalImg" src="" alt="" />
+      <div class="modal-poster-overlay"></div>
+      <button class="modal-close" id="modalClose">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-type" id="modalType"></div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <div class="modal-info">
+        <div>
+          <div class="modal-score" id="modalScore"></div>
+          <div class="modal-score-label">คะแนน / 10</div>
+        </div>
+        <div class="modal-meta" id="modalMeta"></div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+    </div>
+  </div>
+</div>
+
+<!-- ===== BACK TO TOP ===== -->
+<button id="backToTop" aria-label="กลับด้านบน">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
